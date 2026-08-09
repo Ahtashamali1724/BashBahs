@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Order Confirmed — SAHAK</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%237c9885%22/></svg>" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo"><span class="dot"></span>SAHAK</a>
+    <div></div>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <div class="confirm-box" id="confirm-box"></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-bottom" style="max-width:var(--max-width);margin:0 auto;border-top:none;">
+    <span>© 2026 SAHAK Skincare. All rights reserved.</span>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script>
+  const order = JSON.parse(localStorage.getItem("sahak_last_order") || "null");
+  const box = document.getElementById("confirm-box");
+  if (!order) {
+    box.innerHTML = `
+      <h1>No recent order found</h1>
+      <p>Looks like you haven't placed an order yet.</p>
+      <a href="shop.html" class="btn btn-primary">Start Shopping</a>`;
+  } else {
+    const itemsHTML = order.items
+      .map((i) => `<div class="order-line"><div class="grow"><strong>${i.name}</strong><span>${i.size} · Qty ${i.qty}</span></div><span>${money(i.price * i.qty)}</span></div>`)
+      .join("");
+    box.innerHTML = `
+      <div class="check">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h1>Thank you, ${order.customerName.split(" ")[0] || "friend"}!</h1>
+      <p>Your order has been placed successfully. A confirmation has been sent to ${order.email}.</p>
+      <div class="order-number">Order #${order.orderNumber}</div>
+      <div style="text-align:left;margin:20px 0;">${itemsHTML}</div>
+      <div class="summary-row total"><span>Total Paid</span><span>${money(order.total)}</span></div>
+      <p style="margin-top:20px;font-size:13px;">Payment method: ${order.paymentMethod === "cod" ? "Cash on Delivery" : order.paymentMethod === "card" ? "Card (demo)" : "PayPal (demo)"}</p>
+      <div style="display:flex;gap:12px;justify-content:center;margin-top:24px;flex-wrap:wrap;">
+        <a href="shop.html" class="btn btn-primary">Continue Shopping</a>
+        <a href="index.html" class="btn btn-outline">Back to Home</a>
+      </div>`;
+  }
+</script>
+</body>
+</html>
