@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SAHAK Skincare — Clean, Effective Skincare for Every Skin</title>
+<meta name="description" content="Shop SAHAK skincare — clean, dermatologist-tested cleansers, serums, moisturizers and sun care for every skin type. Free shipping over $40." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%237c9885%22/></svg>" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<div class="announce">Free shipping on all orders over $40 · 30-day money-back guarantee</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo"><span class="dot"></span>SAHAK</a>
+
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html" class="active">Home</a>
+      <a href="shop.html">Shop All</a>
+      <a href="shop.html?category=Serums">Serums</a>
+      <a href="shop.html?category=Moisturizers">Moisturizers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <form class="header-search" data-search-form role="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m21 21-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" placeholder="Search products..." aria-label="Search products" />
+      </form>
+      <a href="cart.html" class="icon-btn" aria-label="View cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 6h15l-1.5 9h-12L5 3H2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="18" cy="20" r="1.5" fill="currentColor"/></svg>
+        <span class="cart-badge" data-cart-count>0</span>
+      </a>
+    </div>
+  </div>
+</header>
+<div class="nav-scrim"></div>
+
+<main id="main">
+
+  <section class="hero">
+    <div>
+      <span class="hero-eyebrow">Clean · Cruelty-free · Dermatologist tested</span>
+      <h1>Skincare that loves your skin back.</h1>
+      <p class="lead">SAHAK blends clinically-backed actives with gentle, skin-loving ingredients — so everyone, on every budget, can build a routine that actually works.</p>
+      <div class="hero-actions">
+        <a href="shop.html" class="btn btn-primary">Shop Bestsellers</a>
+        <a href="about.html" class="btn btn-outline">Our Story</a>
+      </div>
+      <div class="hero-trust">
+        <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 4C10 4 4 10 4 20c10 0 16-6 16-16Z" fill="#7c9885"/></svg>Cruelty-free & vegan</div>
+        <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5l-8-3Z" fill="#7c9885"/></svg>Dermatologist tested</div>
+        <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 6h13v10H2zM15 10h4l3 3v3h-7z" fill="#7c9885"/><circle cx="6.5" cy="18.5" r="2" fill="#7c9885"/><circle cx="17.5" cy="18.5" r="2" fill="#7c9885"/></svg>Free shipping over $40</div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="jar"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <h2>Shop by Category</h2>
+        <p>Find your routine, one step at a time.</p>
+      </div>
+      <a href="shop.html" class="btn btn-light btn-sm">View all →</a>
+    </div>
+    <div class="cat-grid" id="cat-grid"></div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="section-head">
+      <div>
+        <h2>Bestsellers</h2>
+        <p>Loved by thousands of happy skin.</p>
+      </div>
+      <a href="shop.html" class="btn btn-light btn-sm">Shop all →</a>
+    </div>
+    <div class="product-grid" id="bestsellers-grid"></div>
+  </section>
+
+  <section class="trust-strip">
+    <div class="trust-grid">
+      <div>
+        <h4>🌿 Clean Formulas</h4>
+        <p>No sulfates, parabens or dyes — ever.</p>
+      </div>
+      <div>
+        <h4>🐇 Cruelty-Free</h4>
+        <p>Never tested on animals, always.</p>
+      </div>
+      <div>
+        <h4>🚚 Fast Shipping</h4>
+        <p>Free on orders over $40, ships in 1-2 days.</p>
+      </div>
+      <div>
+        <h4>↩️ 30-Day Returns</h4>
+        <p>Not the right fit? Easy, no-hassle returns.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <h2>New Arrivals</h2>
+        <p>Fresh off the formulation bench.</p>
+      </div>
+    </div>
+    <div class="product-grid" id="new-grid"></div>
+  </section>
+
+  <section class="newsletter">
+    <h2>Get 10% off your first order</h2>
+    <p>Skincare tips, routine guides, and early access to new drops.</p>
+    <form class="newsletter-form" data-newsletter-form>
+      <label class="visually-hidden" for="nl-email">Email address</label>
+      <input id="nl-email" type="email" required placeholder="Enter your email" />
+      <button class="btn btn-primary" type="submit">Subscribe</button>
+    </form>
+    <p class="newsletter-note">By subscribing you agree to our Privacy Policy. Unsubscribe anytime.</p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="logo"><span class="dot"></span>SAHAK</a>
+      <p style="margin-top:12px;">Clean, effective skincare for every skin — formulated with intention, priced for everyone.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Shop</h5>
+      <a href="shop.html">All Products</a>
+      <a href="shop.html?category=Serums">Serums</a>
+      <a href="shop.html?category=Moisturizers">Moisturizers</a>
+      <a href="shop.html?category=Sun+Care">Sun Care</a>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html#faq">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h5>Help</h5>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Shipping & Returns</a>
+      <a href="contact.html">Track Order</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 SAHAK Skincare. All rights reserved.</span>
+    <div class="payment-icons">
+      <span>VISA</span><span>MC</span><span>AMEX</span><span>PAYPAL</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script>
+  const CAT_ICON = { "Cleansers":"bottle","Serums":"drop","Moisturizers":"jar","Sun Care":"sun","Masks & Exfoliants":"jar","Eye Care":"jar","Body Care":"jar","Lip Care":"drop","Sets & Bundles":"gift" };
+  document.getElementById("cat-grid").innerHTML = CATEGORIES.map(c => `
+    <a class="cat-card" href="shop.html?category=${encodeURIComponent(c)}">
+      <div class="cat-icon" style="color:var(--sage-dark)">${ICONS[CAT_ICON[c] || "jar"]}</div>
+      <span>${c}</span>
+    </a>`).join("");
+
+  const bestsellers = PRODUCTS.filter(p => p.badge === "Bestseller").slice(0, 4);
+  document.getElementById("bestsellers-grid").innerHTML = bestsellers.map(productCardHTML).join("");
+
+  const newArrivals = PRODUCTS.filter(p => p.badge === "New").slice(0, 4);
+  document.getElementById("new-grid").innerHTML = newArrivals.map(productCardHTML).join("");
+</script>
+</body>
+</html>

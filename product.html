@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title id="page-title">Product — SAHAK</title>
+<meta name="description" content="Shop SAHAK skincare products." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%237c9885%22/></svg>" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<div class="announce">Free shipping on all orders over $40 · 30-day money-back guarantee</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo"><span class="dot"></span>SAHAK</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop All</a>
+      <a href="shop.html?category=Serums">Serums</a>
+      <a href="shop.html?category=Moisturizers">Moisturizers</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <form class="header-search" data-search-form role="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m21 21-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" placeholder="Search products..." aria-label="Search products" />
+      </form>
+      <a href="cart.html" class="icon-btn" aria-label="View cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6 6h15l-1.5 9h-12L5 3H2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.5" fill="currentColor"/><circle cx="18" cy="20" r="1.5" fill="currentColor"/></svg>
+        <span class="cart-badge" data-cart-count>0</span>
+      </a>
+    </div>
+  </div>
+</header>
+<div class="nav-scrim"></div>
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="index.html">Home</a> / <a href="shop.html">Shop</a> / <span id="crumb-name"></span>
+</nav>
+
+<main id="main">
+  <div id="pdp-root"></div>
+  <div class="tabs" id="tabs-root"></div>
+
+  <section class="section" style="padding-top:0;">
+    <div class="section-head">
+      <div><h2>You may also like</h2></div>
+    </div>
+    <div class="product-grid" id="related-grid"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <a href="index.html" class="logo"><span class="dot"></span>SAHAK</a>
+      <p style="margin-top:12px;">Clean, effective skincare for every skin — formulated with intention, priced for everyone.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Shop</h5>
+      <a href="shop.html">All Products</a>
+      <a href="shop.html?category=Serums">Serums</a>
+      <a href="shop.html?category=Moisturizers">Moisturizers</a>
+      <a href="shop.html?category=Sun+Care">Sun Care</a>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html#faq">FAQ</a>
+    </div>
+    <div class="footer-col">
+      <h5>Help</h5>
+      <a href="cart.html">Cart</a>
+      <a href="contact.html">Shipping & Returns</a>
+      <a href="contact.html">Track Order</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 SAHAK Skincare. All rights reserved.</span>
+    <div class="payment-icons"><span>VISA</span><span>MC</span><span>AMEX</span><span>PAYPAL</span></div>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script src="js/product-page.js"></script>
+</body>
+</html>
